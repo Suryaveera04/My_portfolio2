@@ -13,11 +13,93 @@
   
 .projects-container .projects-grid .project {
     text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.projects-container .projects-grid .project img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    display: block;
+}
+
+.project h2 {
+    margin-top: 16px;
+    margin-bottom: 8px;
 }
   
 .project h2:hover {
     text-decoration: underline;
     transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out;
+}
+
+.project p {
+    margin-top: 4px;
+    margin-bottom: 12px;
+    line-height: 1.55;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.project-tech-tag {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.78rem;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #e6edf3;
+}
+
+.project-links {
+    display: flex;
+    gap: 14px;
+    margin-top: auto;
+    padding-top: 4px;
+}
+
+.project-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1px solid rgba(130, 80, 255, 0.55);
+    background-color: rgba(80, 0, 202, 0.18);
+    transition: background-color 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+
+    &:hover {
+        background-color: #5000ca;
+        border-color: #5000ca;
+        color: white !important;
+        transform: translateY(-1px);
+    }
+}
+
+.light-mode {
+    .project-tech-tag {
+        background-color: rgba(13, 17, 22, 0.06);
+        border-color: rgba(13, 17, 22, 0.15);
+        color: #272822;
+    }
+
+    .project-link-btn {
+        background-color: rgba(80, 0, 202, 0.08);
+        color: #5000ca;
+
+        &:hover {
+            background-color: #5000ca;
+            color: white !important;
+        }
+    }
 }
   
 .zoom {
@@ -27,7 +109,7 @@
 }
   
 .zoom:hover {
-    transform: scale(1.05);
+    transform: scale(1.03);
 }
 
 @media screen {
@@ -43,7 +125,7 @@
         }
       
         .projects-container .projects-grid .project {
-            padding-bottom: 5%;
+            padding-bottom: 8%;
         }
     }
 }

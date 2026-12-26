@@ -20,8 +20,21 @@
     }
 }
 
-.vertical-timeline p {
+.vertical-timeline p,
+.vertical-timeline ul,
+.vertical-timeline li {
     color: rgb(39, 40, 34);
+}
+
+.timeline-bullets {
+    margin: 10px 0 0;
+    padding-left: 18px;
+    font-size: 0.95rem;
+    line-height: 1.55;
+
+    li {
+        margin-bottom: 6px;
+    }
 }
 
 .vertical-timeline-element p {
